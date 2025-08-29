@@ -1,0 +1,34 @@
+[
+  {
+    "id": "p-001",
+    "name": "APB Classic Tee - Black",
+    "description": "Premium cotton tee, tailored fit. Made in Indonesia.",
+    "price": 149000,
+    "image": "https://picsum.photos/seed/apb1/800/800",
+    "collection": "Men"
+  },
+  {
+    "id": "p-002",
+    "name": "APB Linen Shirt - Sand",
+    "description": "Lightweight linen shirt for warm days.",
+    "price": 279000,
+    "image": "https://picsum.photos/seed/apb2/800/800",
+    "collection": "Men"
+  },
+  {
+    "id": "p-003",
+    "name": "APB Minimal Dress - Ivory",
+    "description": "Elegant silhouette dress with premium finish.",
+    "price": 399000,
+    "image": "https://picsum.photos/seed/apb3/800/800",
+    "collection": "Women"
+  },
+  {
+    "id": "p-004",
+    "name": "APB Everyday Tote",
+    "description": "Durable canvas tote, stylish for daily use.",
+    "price": 129000,
+    "image": "https://picsum.photos/seed/apb4/800/800",
+    "collection": "Accessories"
+  }
+]

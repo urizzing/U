@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "APB Oversized Tee",
+    "description": "Kaos premium bahan cotton combed 30s",
+    "price": 149000,
+    "image": "https://via.placeholder.com/300x400.png?text=APB+Tee"
+  },
+  {
+    "id": 2,
+    "name": "APB Cargo Pants",
+    "description": "Celana cargo streetwear",
+    "price": 299000,
+    "image": "https://via.placeholder.com/300x400.png?text=APB+Cargo"
+  }
+]
